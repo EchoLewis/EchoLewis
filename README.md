@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi all, I'm EchoLewis
 
-<!--
-**EchoLewis/EchoLewis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer who enjoys CTFs and climbing
 
-Here are some ideas to get you started:
+Hey folks! I'm a machine learning engineer who enjoys electronics. Building with Java. 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Software developer · JavaScript & Node.js.
+
+**Languages:** Thai & Dutch speaker
+
+**Off-screen:** Into manga and history. A firm believer in good documentation.
+
+**Things I build with:** Go & PostgreSQL, JavaScript & React, Kotlin & Android, Perl, SQL
+
+**Random fact:** I once fixed a bug by deleting code.
